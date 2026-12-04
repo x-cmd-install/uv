@@ -14,15 +14,15 @@ x install uv
 
 ## Code insight
 
-Total: **659,536** lines of code across **1349** files in the top 5 languages.
+Total: **659,980** lines of code across **1351** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 499,965 | 18,217 | 50,561 | 772 |
-| Json | 119,923 | 0 | 0 | 17 |
-| Toml | 15,315 | 875 | 2,317 | 401 |
-| Yaml | 12,148 | 461 | 1,452 | 57 |
-| Python | 8,929 | 868 | 1,578 | 102 |
+| Rust | 499,917 | 18,208 | 50,607 | 773 |
+| Json | 120,345 | 0 | 0 | 17 |
+| Toml | 15,377 | 875 | 2,325 | 402 |
+| Yaml | 12,151 | 461 | 1,452 | 57 |
+| Python | 8,934 | 868 | 1,578 | 102 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **659,536** lines of code across **1349** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.13.12` (2026-12-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 42
 
 ## Popularity
 
-- **Stars**: 92,910 · **Forks**: 4,020 · **Open issues**: 9,495 · **Contributors**: 620
+- **Stars**: 92,962 · **Forks**: 4,018 · **Open issues**: 9,496 · **Contributors**: 620
 
 ## Totals (cumulative)
 
-- **Releases**: 335 · **Merged PRs**: 11464 · **Open PRs**: 711 · **Closed issues**: 7081 · **Open issues**: 2414 · **Commits**: 11513
+- **Releases**: 335 · **Merged PRs**: 11469 · **Open PRs**: 712 · **Closed issues**: 7084 · **Open issues**: 2412 · **Commits**: 11518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 6 | 172 | 109 | 24 | 37 | 204 |
-| last60d | 2026-10-04 | 14 | 737 | 219 | 69 | 102 | 863 |
-| 90d | 2026-09-04 | 28 | 1145 | 288 | 115 | 124 | 1349 |
-| last180d | 2026-06-06 | 52 | 2243 | 435 | 256 | 244 | 2774 |
-| 360d | 2025-12-08 | 98 | 3545 | 570 | 733 | 611 | 4339 |
-| last720d | 2024-12-13 | 100 | 6427 | 693 | 3334 | 1781 | 6403 |
+| 30d | 2026-11-04 | 5 | 172 | 110 | 24 | 33 | 211 |
+| last60d | 2026-10-05 | 14 | 711 | 216 | 72 | 96 | 870 |
+| 90d | 2026-09-05 | 27 | 1145 | 290 | 117 | 121 | 1356 |
+| last180d | 2026-06-07 | 52 | 2247 | 437 | 256 | 241 | 2781 |
+| 360d | 2025-12-09 | 98 | 3540 | 571 | 734 | 603 | 4346 |
+| last720d | 2024-12-14 | 100 | 6429 | 694 | 3332 | 1778 | 6393 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for uv lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:41:01Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:00:52Z._
