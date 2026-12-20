@@ -14,11 +14,11 @@ x install uv
 
 ## 代码洞察
 
-合计: **673,285** 行代码（覆盖前 5 种语言、共 **1384** 个文件）。
+合计: **673,310** 行代码（覆盖前 5 种语言、共 **1384** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 508,589 | 18,291 | 51,502 | 789 |
+| Rust | 508,614 | 18,294 | 51,506 | 789 |
 | Json | 124,494 | 0 | 0 | 17 |
 | Toml | 15,538 | 879 | 2,382 | 409 |
 | Yaml | 12,641 | 476 | 1,470 | 67 |
@@ -38,22 +38,22 @@ x install uv
 
 ## 流行度
 
-- **Star**: 93,456 · **Fork**: 4,000 · **开放 issue**: 9,547 · **贡献者**: 627
+- **Star**: 93,514 · **Fork**: 4,002 · **开放 issue**: 9,549 · **贡献者**: 627
 
 ## 累计统计
 
-- **发布数**: 341 · **已合并 PR**: 11815 · **开放 PR**: 779 · **已关闭 issue**: 7174 · **开放 issue**: 2373 · **提交数**: 11844
+- **发布数**: 341 · **已合并 PR**: 11819 · **开放 PR**: 782 · **已关闭 issue**: 7174 · **开放 issue**: 2375 · **提交数**: 11848
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 9 | 432 | 147 | 36 | 37 | 620 |
-| last60d | 2026-10-20 | 16 | 675 | 238 | 74 | 94 | 933 |
-| 90d | 2026-09-20 | 26 | 1258 | 325 | 119 | 133 | 1571 |
-| last180d | 2026-06-22 | 54 | 2447 | 488 | 259 | 231 | 3150 |
-| 360d | 2025-12-24 | 100 | 3831 | 630 | 728 | 567 | 4783 |
-| last720d | 2024-12-29 | 100 | 6633 | 759 | 3268 | 1726 | 6583 |
+| 30d | 2026-11-20 | 9 | 430 | 145 | 36 | 37 | 575 |
+| last60d | 2026-10-21 | 14 | 664 | 241 | 70 | 94 | 796 |
+| 90d | 2026-09-21 | 26 | 1243 | 329 | 118 | 135 | 1489 |
+| last180d | 2026-06-23 | 54 | 2444 | 492 | 256 | 232 | 3086 |
+| 360d | 2025-12-25 | 100 | 3835 | 633 | 728 | 569 | 4771 |
+| last720d | 2024-12-30 | 100 | 6626 | 762 | 3258 | 1726 | 6584 |
 
 ## Release 资产
 
@@ -102,22 +102,6 @@ x install uv
 | [uv-x86_64-unknown-linux-musl.tar.gz](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz) | 18.2 MiB | `native/linux/x64/musl` |
 | [uv-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz.sha256) | 102 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/uv) 上共有 **439** 个发行版报告此项目。**37** 个 ✅ 已是最新上游版本，**163** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.9.17` | ⚠️ outdated |
-| Debian 14 | `0.9.17` | ⚠️ outdated |
-| Arch | `0.14.0` | ✅ latest |
-| Homebrew | `0.14.0` | ✅ latest |
-| Fedora rawhide | `0.13.17` | ⚠️ outdated |
-| Nix unstable | `0.13.13` | ⚠️ outdated |
-| Void | `0.13.17` | ⚠️ outdated |
-| Alpine edge | `0.14.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.13.15` | ⚠️ outdated |
-
 ## 改进这些数据
 
 uv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `uv` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -127,4 +111,4 @@ uv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:19:59Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:48:42Z._
