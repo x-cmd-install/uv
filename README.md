@@ -38,22 +38,22 @@ Total: **674,799** lines of code across **1389** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 93,744 · **Forks**: 3,967 · **Open issues**: 9,559 · **Contributors**: 628
+- **Stars**: 93,793 · **Forks**: 3,963 · **Open issues**: 9,560 · **Contributors**: 628
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 11860 · **Open PRs**: 781 · **Closed issues**: 7178 · **Open issues**: 2381 · **Commits**: 11889
+- **Releases**: 341 · **Merged PRs**: 11860 · **Open PRs**: 782 · **Closed issues**: 7178 · **Open issues**: 2382 · **Commits**: 11889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 9 | 428 | 137 | 38 | 39 | 621 |
-| last60d | 2026-10-25 | 13 | 643 | 225 | 70 | 90 | 842 |
-| 90d | 2026-09-25 | 25 | 1231 | 318 | 115 | 135 | 1535 |
-| last180d | 2026-06-27 | 53 | 2450 | 491 | 255 | 231 | 3132 |
-| 360d | 2025-12-29 | 100 | 3872 | 632 | 722 | 570 | 4817 |
-| last720d | 2025-01-03 | 100 | 6649 | 760 | 3239 | 1725 | 6602 |
+| 30d | 2026-11-25 | 8 | 428 | 138 | 37 | 39 | 621 |
+| last60d | 2026-10-26 | 13 | 625 | 221 | 68 | 88 | 842 |
+| 90d | 2026-09-26 | 24 | 1229 | 318 | 115 | 136 | 1535 |
+| last180d | 2026-06-28 | 52 | 2449 | 491 | 255 | 232 | 3132 |
+| 360d | 2025-12-30 | 100 | 3863 | 633 | 717 | 570 | 4817 |
+| last720d | 2025-01-04 | 100 | 6647 | 761 | 3238 | 1726 | 6600 |
 
 ## Release assets
 
@@ -102,6 +102,22 @@ Total: **674,799** lines of code across **1389** files in the top 5 languages.
 | [uv-x86_64-unknown-linux-musl.tar.gz](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz) | 18.2 MiB | `native/linux/x64/musl` |
 | [uv-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz.sha256) | 102 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **441** distros on [repology.org](https://repology.org/project/uv). **71** are ✅ on the latest upstream release, **128** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.9.17` | ⚠️ outdated |
+| Debian 14 | `0.9.17` | ⚠️ outdated |
+| Arch | `0.14.0` | ✅ latest |
+| Homebrew | `0.14.0` | ✅ latest |
+| Fedora rawhide | `0.13.17` | ⚠️ outdated |
+| Nix unstable | `0.13.13` | ⚠️ outdated |
+| Void | `0.13.17` | ⚠️ outdated |
+| Alpine edge | `0.14.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for uv lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `uv` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -111,4 +127,4 @@ Install metadata for uv lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:14:41Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:23:57Z._

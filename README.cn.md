@@ -38,22 +38,22 @@ x install uv
 
 ## 流行度
 
-- **Star**: 93,744 · **Fork**: 3,967 · **开放 issue**: 9,559 · **贡献者**: 628
+- **Star**: 93,793 · **Fork**: 3,963 · **开放 issue**: 9,560 · **贡献者**: 628
 
 ## 累计统计
 
-- **发布数**: 341 · **已合并 PR**: 11860 · **开放 PR**: 781 · **已关闭 issue**: 7178 · **开放 issue**: 2381 · **提交数**: 11889
+- **发布数**: 341 · **已合并 PR**: 11860 · **开放 PR**: 782 · **已关闭 issue**: 7178 · **开放 issue**: 2382 · **提交数**: 11889
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 9 | 428 | 137 | 38 | 39 | 621 |
-| last60d | 2026-10-25 | 13 | 643 | 225 | 70 | 90 | 842 |
-| 90d | 2026-09-25 | 25 | 1231 | 318 | 115 | 135 | 1535 |
-| last180d | 2026-06-27 | 53 | 2450 | 491 | 255 | 231 | 3132 |
-| 360d | 2025-12-29 | 100 | 3872 | 632 | 722 | 570 | 4817 |
-| last720d | 2025-01-03 | 100 | 6649 | 760 | 3239 | 1725 | 6602 |
+| 30d | 2026-11-25 | 8 | 428 | 138 | 37 | 39 | 621 |
+| last60d | 2026-10-26 | 13 | 625 | 221 | 68 | 88 | 842 |
+| 90d | 2026-09-26 | 24 | 1229 | 318 | 115 | 136 | 1535 |
+| last180d | 2026-06-28 | 52 | 2449 | 491 | 255 | 232 | 3132 |
+| 360d | 2025-12-30 | 100 | 3863 | 633 | 717 | 570 | 4817 |
+| last720d | 2025-01-04 | 100 | 6647 | 761 | 3238 | 1726 | 6600 |
 
 ## Release 资产
 
@@ -102,6 +102,22 @@ x install uv
 | [uv-x86_64-unknown-linux-musl.tar.gz](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz) | 18.2 MiB | `native/linux/x64/musl` |
 | [uv-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz.sha256) | 102 B | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/uv) 上共有 **441** 个发行版报告此项目。**71** 个 ✅ 已是最新上游版本，**128** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.9.17` | ⚠️ outdated |
+| Debian 14 | `0.9.17` | ⚠️ outdated |
+| Arch | `0.14.0` | ✅ latest |
+| Homebrew | `0.14.0` | ✅ latest |
+| Fedora rawhide | `0.13.17` | ⚠️ outdated |
+| Nix unstable | `0.13.13` | ⚠️ outdated |
+| Void | `0.13.17` | ⚠️ outdated |
+| Alpine edge | `0.14.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.14.0` | ✅ latest |
+
 ## 改进这些数据
 
 uv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `uv` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -111,4 +127,4 @@ uv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T07:14:42Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:23:58Z._
