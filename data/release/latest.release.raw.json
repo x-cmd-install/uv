@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 94226,
       "digest": "sha256:d7c493a1847c558b3b238c28b7dd9cb21a7594c954c6acb7132fcaae3088568b",
-      "download_count": 905,
+      "download_count": 966,
       "created_at": "2026-12-17T22:59:36Z",
       "updated_at": "2026-12-17T22:59:36Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/dist-manifest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1901,
       "digest": "sha256:1cfd77a068c4e174e435b41479f8c641fd8c040dab7b7574120f24469418865f",
-      "download_count": 18193,
+      "download_count": 20365,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:37Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/sha256.sum"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9211925,
       "digest": "sha256:19b0137ea0cd936d640eb62ea5c1666515bba457eb234f5777e6f5c86b05ca5a",
-      "download_count": 301,
+      "download_count": 330,
       "created_at": "2026-12-17T22:59:36Z",
       "updated_at": "2026-12-17T22:59:37Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/source.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 81,
       "digest": "sha256:ed082429e50405e5db3812c0b7a139d057b5b3fe45925a3e00786186f7f16ae3",
-      "download_count": 796,
+      "download_count": 883,
       "created_at": "2026-12-17T22:59:36Z",
       "updated_at": "2026-12-17T22:59:36Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/source.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 14761448,
       "digest": "sha256:9f29a3f22aff771cb5695eb5e3f77e359177e6d09ea0278b0aa3928ec6b63fb1",
-      "download_count": 273106,
+      "download_count": 306783,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:38Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-apple-darwin.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:503ba67d1c22dbd90904ad2ee5901f2cb3b23c3aa9fd5c548c59088e33baf7f4",
-      "download_count": 16629,
+      "download_count": 19174,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:37Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-apple-darwin.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 16033577,
       "digest": "sha256:8499027486706f43a068b484e8ff22cc2eafe84d9207da46de848832544ff404",
-      "download_count": 11042,
+      "download_count": 12505,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:38Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:97c31be898f08b856f8ca93059240050019fd3cb09cfd80f45d42ce1b135d3cf",
-      "download_count": 1218,
+      "download_count": 1357,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:38Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 16372297,
       "digest": "sha256:8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef",
-      "download_count": 988361,
+      "download_count": 1094521,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:39Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:cb1c1815b66b9f5a5e80fb502d597ca201c77ad46b1cbde4ec4cd7c93e8a1a04",
-      "download_count": 8848,
+      "download_count": 10097,
       "created_at": "2026-12-17T22:59:37Z",
       "updated_at": "2026-12-17T22:59:38Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 17557357,
       "digest": "sha256:b2e6fd5c9810c7a510850c23d53b673c46c38cbdf88c20c20a4e2f2fcc6c699c",
-      "download_count": 31685,
+      "download_count": 35781,
       "created_at": "2026-12-17T22:59:38Z",
       "updated_at": "2026-12-17T22:59:39Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 103,
       "digest": "sha256:fc9a765ad803a6fdc7e34e01af939b69f7c76ede24716a6bcd6dd3f7f8dfd0b2",
-      "download_count": 1724,
+      "download_count": 1954,
       "created_at": "2026-12-17T22:59:38Z",
       "updated_at": "2026-12-17T22:59:39Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 18121836,
       "digest": "sha256:6a9d25c338673a400c2ad8452c8834f4d94925a99fc41f6e7acd39c76c30a008",
-      "download_count": 230,
+      "download_count": 260,
       "created_at": "2026-12-17T22:59:38Z",
       "updated_at": "2026-12-17T22:59:40Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-arm-unknown-linux-musleabihf.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:da30d1f80a1b699e553e84fa1fcc0200e7750517fcbb2f2cd54aa4815a4e046d",
-      "download_count": 810,
+      "download_count": 904,
       "created_at": "2026-12-17T22:59:38Z",
       "updated_at": "2026-12-17T22:59:39Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-arm-unknown-linux-musleabihf.tar.gz.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 17716664,
       "digest": "sha256:56c065bfae8b4eec057c17cca41e83d8bd6838de9974646b038178de4e1dcca1",
-      "download_count": 532,
+      "download_count": 598,
       "created_at": "2026-12-17T22:59:39Z",
       "updated_at": "2026-12-17T22:59:40Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-gnueabihf.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:89bee2c62ef1b8bc2fce2d143325526a90c82f38b972ac4c637044dd1d820d53",
-      "download_count": 1025,
+      "download_count": 1163,
       "created_at": "2026-12-17T22:59:39Z",
       "updated_at": "2026-12-17T22:59:39Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-gnueabihf.tar.gz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 17706933,
       "digest": "sha256:0299779ce210612c5f2aed1805fca5911fb96b4caa67db38508c9204d61c0d78",
-      "download_count": 224,
+      "download_count": 251,
       "created_at": "2026-12-17T22:59:39Z",
       "updated_at": "2026-12-17T22:59:42Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-musleabihf.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:f55aea54ac3658b8394a12d7f2dcdbdc69080de74c0bd39738d6c2f1e2a7de8a",
-      "download_count": 812,
+      "download_count": 919,
       "created_at": "2026-12-17T22:59:40Z",
       "updated_at": "2026-12-17T22:59:40Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-armv7-unknown-linux-musleabihf.tar.gz.sha256"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 16597018,
       "digest": "sha256:47fc25bc672b9c1616e00fb3503ea22187c0d7503d1aab2d9b8d5c8db835844a",
-      "download_count": 644,
+      "download_count": 685,
       "created_at": "2026-12-17T22:59:40Z",
       "updated_at": "2026-12-17T22:59:41Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 94,
       "digest": "sha256:a965c7034a196896d106d2cc35330437f51023ac65d89b02b8f7315b5fab2167",
-      "download_count": 850,
+      "download_count": 936,
       "created_at": "2026-12-17T22:59:40Z",
       "updated_at": "2026-12-17T22:59:41Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-pc-windows-msvc.zip.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 18686695,
       "digest": "sha256:0fe2ebcce6b186abbe6df7980bc358128d2ee2d57177230971dacb533e6de190",
-      "download_count": 418,
+      "download_count": 469,
       "created_at": "2026-12-17T22:59:40Z",
       "updated_at": "2026-12-17T22:59:41Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-unknown-linux-gnu.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:e0ba39853d4224d35da4d84ac9e43b522a6d1c13d07515b4ae7aa6a35b7e26b4",
-      "download_count": 1014,
+      "download_count": 1149,
       "created_at": "2026-12-17T22:59:41Z",
       "updated_at": "2026-12-17T22:59:41Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-unknown-linux-gnu.tar.gz.sha256"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 17976409,
       "digest": "sha256:c9750f5c1d7889ee8157e430534c5a4b77d5aa0edab51c29f46a64a483b295fb",
-      "download_count": 234,
+      "download_count": 259,
       "created_at": "2026-12-17T22:59:41Z",
       "updated_at": "2026-12-17T22:59:42Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-unknown-linux-musl.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:d72ef31883251ebec045aff94da25713198b4d859bfdb997d9c5e94029a96e5a",
-      "download_count": 808,
+      "download_count": 914,
       "created_at": "2026-12-17T22:59:41Z",
       "updated_at": "2026-12-17T22:59:41Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-i686-unknown-linux-musl.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 23285,
       "digest": "sha256:e4ab7a4097f3b735d0b4bf472ef1887a25a383c5b244d966f090ac35530b1535",
-      "download_count": 4533,
+      "download_count": 5045,
       "created_at": "2026-12-17T22:59:36Z",
       "updated_at": "2026-12-17T22:59:36Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-installer.ps1"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 71300,
       "digest": "sha256:1cf969be5fcc047c827961e3d01261692caa370a456a3c422cdb1e8baed247f3",
-      "download_count": 82683,
+      "download_count": 90960,
       "created_at": "2026-12-17T22:59:36Z",
       "updated_at": "2026-12-17T22:59:36Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-installer.sh"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 19939096,
       "digest": "sha256:8b3bb3cfd3f9f97ec15333b8c6d3eda7f56cae61b07ef5dac6553952cd8730be",
-      "download_count": 471,
+      "download_count": 531,
       "created_at": "2026-12-17T22:59:41Z",
       "updated_at": "2026-12-17T22:59:43Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-powerpc64le-unknown-linux-gnu.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:e5f3a86a486238fbc9a661d17d9b3ae766f9fc4822e8d55e20b55e6f89d1a7bd",
-      "download_count": 1023,
+      "download_count": 1143,
       "created_at": "2026-12-17T22:59:42Z",
       "updated_at": "2026-12-17T22:59:42Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-powerpc64le-unknown-linux-gnu.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 18121545,
       "digest": "sha256:9fab00ef221128e8b1f8fb779e51ac9955e866b25b08be648765092757f7b5b3",
-      "download_count": 352,
+      "download_count": 394,
       "created_at": "2026-12-17T22:59:42Z",
       "updated_at": "2026-12-17T22:59:43Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 104,
       "digest": "sha256:d3ecb96b690a1e6296e717b33a6980a1ac9356bf36c6ce5cb5eb6cd8af89178e",
-      "download_count": 872,
+      "download_count": 975,
       "created_at": "2026-12-17T22:59:42Z",
       "updated_at": "2026-12-17T22:59:43Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-riscv64gc-unknown-linux-gnu.tar.gz.sha256"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 18075885,
       "digest": "sha256:80af2b8e2d3f9aae305a80160ea36b8383615be13ce3cbfc741da9f5e862a377",
-      "download_count": 207,
+      "download_count": 231,
       "created_at": "2026-12-17T22:59:42Z",
       "updated_at": "2026-12-17T22:59:44Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-riscv64gc-unknown-linux-musl.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:a4b33293935890d446d8b067f22ba8f46efe2773bf54b21e8c710553d637d0f6",
-      "download_count": 781,
+      "download_count": 871,
       "created_at": "2026-12-17T22:59:43Z",
       "updated_at": "2026-12-17T22:59:43Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-riscv64gc-unknown-linux-musl.tar.gz.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 19835067,
       "digest": "sha256:a4e84c258484c9a9c36cd4472c9578d1c5740ab4309f2d1e9d8ad9744aa42642",
-      "download_count": 351,
+      "download_count": 394,
       "created_at": "2026-12-17T22:59:43Z",
       "updated_at": "2026-12-17T22:59:44Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-s390x-unknown-linux-gnu.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:5adc45916b98fcd408f0289dcc61770a4c3f0a837babbb88fd5377c6514d41a9",
-      "download_count": 905,
+      "download_count": 1008,
       "created_at": "2026-12-17T22:59:43Z",
       "updated_at": "2026-12-17T22:59:43Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-s390x-unknown-linux-gnu.tar.gz.sha256"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 17705571,
       "digest": "sha256:07fdb9ee2c47f75a690aa112499a47795d16f4d4c6003e1fb039d129a7f75f45",
-      "download_count": 30393,
+      "download_count": 34640,
       "created_at": "2026-12-17T22:59:43Z",
       "updated_at": "2026-12-17T22:59:45Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-apple-darwin.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:729d9ac3bea48697679adf3f6648926b15f50ec9ac0f92574b4a976936fa8821",
-      "download_count": 3800,
+      "download_count": 4311,
       "created_at": "2026-12-17T22:59:44Z",
       "updated_at": "2026-12-17T22:59:44Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-apple-darwin.tar.gz.sha256"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 15809813,
       "digest": "sha256:4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f",
-      "download_count": 734768,
+      "download_count": 828278,
       "created_at": "2026-12-17T22:59:44Z",
       "updated_at": "2026-12-17T22:59:45Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 96,
       "digest": "sha256:56e55cf6c131bfc4ce6f538a81a305be581c917ec40691dc933713f8c3ec4fb9",
-      "download_count": 24613,
+      "download_count": 28373,
       "created_at": "2026-12-17T22:59:44Z",
       "updated_at": "2026-12-17T22:59:44Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip.sha256"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 17300110,
       "digest": "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9",
-      "download_count": 21519120,
+      "download_count": 23570429,
       "created_at": "2026-12-17T22:59:44Z",
       "updated_at": "2026-12-17T22:59:45Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:787cb7b272b9979702ce58bc470521a732d71ea83f1f4106ca8487a400d72d37",
-      "download_count": 53637,
+      "download_count": 60406,
       "created_at": "2026-12-17T22:59:44Z",
       "updated_at": "2026-12-17T22:59:45Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 19079478,
       "digest": "sha256:faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08",
-      "download_count": 50280,
+      "download_count": 58766,
       "created_at": "2026-12-17T22:59:45Z",
       "updated_at": "2026-12-17T22:59:46Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:1fdb0416ffca8e56b03946203e98510b226d2d11184072ad709bc192c45844d8",
-      "download_count": 7292,
+      "download_count": 8488,
       "created_at": "2026-12-17T22:59:45Z",
       "updated_at": "2026-12-17T22:59:45Z",
       "browser_download_url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-musl.tar.gz.sha256"
