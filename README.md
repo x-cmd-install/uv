@@ -38,22 +38,22 @@ Total: **674,799** lines of code across **1389** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 93,836 · **Forks**: 3,965 · **Open issues**: 9,560 · **Contributors**: 628
+- **Stars**: 93,902 · **Forks**: 3,978 · **Open issues**: 9,564 · **Contributors**: 628
 
 ## Totals (cumulative)
 
-- **Releases**: 341 · **Merged PRs**: 11860 · **Open PRs**: 785 · **Closed issues**: 7178 · **Open issues**: 2382 · **Commits**: 11889
+- **Releases**: 341 · **Merged PRs**: 11860 · **Open PRs**: 787 · **Closed issues**: 7178 · **Open issues**: 2386 · **Commits**: 11889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 8 | 427 | 142 | 35 | 38 | 621 |
-| last60d | 2026-10-27 | 13 | 619 | 222 | 66 | 86 | 842 |
-| 90d | 2026-09-27 | 24 | 1227 | 320 | 115 | 134 | 1535 |
-| last180d | 2026-06-29 | 52 | 2432 | 494 | 252 | 231 | 3132 |
-| 360d | 2025-12-31 | 100 | 3862 | 635 | 715 | 570 | 4817 |
-| last720d | 2025-01-05 | 100 | 6647 | 764 | 3232 | 1726 | 6598 |
+| 30d | 2026-11-27 | 8 | 427 | 144 | 35 | 42 | 552 |
+| last60d | 2026-10-28 | 12 | 610 | 222 | 65 | 86 | 775 |
+| 90d | 2026-09-28 | 24 | 1188 | 317 | 114 | 135 | 1449 |
+| last180d | 2026-06-30 | 52 | 2429 | 496 | 252 | 234 | 3080 |
+| 360d | 2026-01-01 | 100 | 3861 | 637 | 714 | 574 | 4764 |
+| last720d | 2025-01-06 | 100 | 6627 | 766 | 3226 | 1726 | 6597 |
 
 ## Release assets
 
@@ -111,4 +111,4 @@ Install metadata for uv lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:47:52Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:41:03Z._
